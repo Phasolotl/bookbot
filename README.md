@@ -1,2 +1,3 @@
 # bookbot
-Building a little bookbot (guided by a course)
+
+BookBot is my first [Boot.dev](https://www.boot.dev) project!
